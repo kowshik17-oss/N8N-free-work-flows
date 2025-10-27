@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # WAHA n8n Workflow Templates
 
 <p align="center">
@@ -204,3 +205,6 @@ Have an idea or looking for a new template?
 Feel free to create new [**Issue** or **PR**](https://github.com/devlikeapro/waha-n8n-templates/pulls) 🙏
 
 
+=======
+# N8N-free-work-flows
+>>>>>>> b4b574caed88737a52ae8c39e8ae2d232e002f8a
