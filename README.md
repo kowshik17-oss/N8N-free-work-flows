@@ -1,16 +1,3 @@
-<<<<<<< HEAD
-# WAHA n8n Workflow Templates
-
-<p align="center">
-  <img src="./WAHA+n8n.png" width='300'/>
-</p>
-
-Templates for [WAHA - WhatsApp HTTP API](https://waha.devlike.pro) and [n8n](https://n8n.io/) workflows using
-[@devlikeapro/n8n-nodes-waha](https://github.com/devlikeapro/n8n-nodes-waha)
-node.
-
-- [**WAHA + n8n: No Code Low Code WhatsApp Automation Step-By-Step Guide**](https://waha.devlike.pro/blog/waha-n8n/)
-- [**🧩 WAHA + n8n Integration**](https://waha.devlike.pro/docs/integrations/n8n/)
 
 # How to use the templates
 
@@ -198,13 +185,3 @@ Explanation of **WAHA Trigger** node
 [**Read more ->**](./waha-trigger-explanation)
 
 <hr>
-
-# Contribute
-
-Have an idea or looking for a new template?
-Feel free to create new [**Issue** or **PR**](https://github.com/devlikeapro/waha-n8n-templates/pulls) 🙏
-
-
-=======
-# N8N-free-work-flows
->>>>>>> b4b574caed88737a52ae8c39e8ae2d232e002f8a
